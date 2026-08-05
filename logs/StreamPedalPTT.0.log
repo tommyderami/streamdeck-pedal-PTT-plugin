@@ -1,0 +1,13 @@
+2026-08-04T23:09:33.689Z ERROR Unable to make PTT helper executable: Error: EPERM: operation not permitted, chmod '/usr/bin/true'
+2026-08-04T23:09:33.690Z ERROR Process encountered uncaught exception 
+Error: Failed to read manifest.json as the file does not exist.
+    at Lazy.<anonymous> (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:15863:11)
+    at get value (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:4382:39)
+    at getManifest (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:15891:19)
+    at Lazy.<anonymous> (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:16767:32)
+    at get value (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:4382:39)
+    at ActionService.registerAction (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:16947:19)
+    at Object.<anonymous> (/Users/tommy/Development/StreamPedalPTT/com.tommy.stream-pedal-ptt.sdPlugin/bin/plugin.cjs:17425:24)
+    at Module._compile (node:internal/modules/cjs/loader:1873:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:2013:10)
+    at Module.load (node:internal/modules/cjs/loader:1596:32)

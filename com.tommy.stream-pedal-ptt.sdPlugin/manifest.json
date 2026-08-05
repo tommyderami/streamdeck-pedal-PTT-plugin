@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Actions": [
+    {
+      "Controllers": [
+        "Keypad"
+      ],
+      "Icon": "imgs/action",
+      "Name": "Hold PTT Key",
+      "PropertyInspectorPath": "ui/settings.html",
+      "States": [
+        {
+          "Image": "imgs/action",
+          "TitleAlignment": "middle"
+        }
+      ],
+      "Tooltip": "Hold a macOS hotkey down for as long as the pedal is pressed.",
+      "UUID": "com.tommy.stream-pedal-ptt.hold-key"
+    }
+  ],
+  "Author": "Tommy",
+  "Category": "Pedal PTT",
+  "CategoryIcon": "imgs/category",
+  "CodePath": "bin/plugin.cjs",
+  "Description": "Turns a Stream Deck Pedal press into a true held macOS hotkey for push-to-talk.",
+  "Icon": "imgs/plugin",
+  "Name": "Pedal PTT",
+  "Nodejs": {
+    "Version": "20"
+  },
+  "OS": [
+    {
+      "Platform": "mac",
+      "MinimumVersion": "13"
+    }
+  ],
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.6"
+  },
+  "UUID": "com.tommy.stream-pedal-ptt",
+  "Version": "0.1.2.0"
+}

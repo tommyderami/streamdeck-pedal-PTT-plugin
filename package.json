@@ -1,0 +1,23 @@
+{
+  "name": "stream-pedal-ptt",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit && node --test tests/*.test.mjs",
+    "pack": "npm run build && streamdeck pack --force com.tommy.stream-pedal-ptt.sdPlugin"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^2.0.1"
+  },
+  "devDependencies": {
+    "@elgato/cli": "^1.7.4",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

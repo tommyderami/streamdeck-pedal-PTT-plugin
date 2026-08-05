@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pedal PTT Settings</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <label>
+    <span>PTT key</span>
+    <select id="preset">
+      <option value="rightOption">Right Option</option>
+      <option value="leftOption">Left Option</option>
+      <option value="rightControl">Right Control</option>
+      <option value="leftControl">Left Control</option>
+      <option value="f13">F13</option>
+      <option value="f14">F14</option>
+      <option value="f15">F15</option>
+      <option value="f16">F16</option>
+      <option value="f17">F17</option>
+      <option value="f18">F18</option>
+      <option value="f19">F19</option>
+      <option value="f20">F20</option>
+    </select>
+  </label>
+
+  <fieldset id="modifiers">
+    <legend>Optional modifiers (F13–F20 only)</legend>
+    <label><input id="command" type="checkbox"> Command</label>
+    <label><input id="option" type="checkbox"> Option</label>
+    <label><input id="control" type="checkbox"> Control</label>
+    <label><input id="shift" type="checkbox"> Shift</label>
+  </fieldset>
+
+  <p>Set PTT App to the same hotkey. Pressing the pedal emits key-down; releasing it emits key-up.</p>
+  <p class="permission">On first use, allow <strong>ptt-helper</strong> in System Settings → Privacy &amp; Security → Accessibility.</p>
+  <script src="settings.js"></script>
+</body>
+</html>
